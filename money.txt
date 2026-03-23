@@ -1,0 +1,3 @@
+Money : 639515
+Target : 599
+current_dollar : 16869
